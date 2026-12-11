@@ -9,7 +9,7 @@ Aplicación AI-first para convertir notas de reuniones en un resumen, acuerdos y
 - Mostrar responsable y fecha solo cuando estén indicados en las notas.
 - Revisar y editar la propuesta antes de compartirla.
 
-Este repositorio contiene el monorepo inicial. La integración de IA, el proveedor, la persistencia y las conexiones con otras herramientas se decidirán con el equipo antes de implementarlas.
+Este repositorio contiene el monorepo inicial. La generación de minutas usará la OpenAI API desde el servidor, con la API key fuera del navegador. Las minutas generadas y editadas se guardarán en `localStorage`; las notas originales no se guardarán ahí. El modelo específico aún debe seleccionarse. La demo será local; el hosting en la nube y SSO quedan para una versión futura.
 
 ## Estructura
 
